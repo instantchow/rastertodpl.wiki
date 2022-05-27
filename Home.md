@@ -14,3 +14,11 @@ There must be something realted to the 3 bells causing the printer to stay in a 
 
 From DPL user programming manual 
 [http://www.scaleservice.net/manuals/DataMax/CDPL.pdf](http://www.scaleservice.net/manuals/DataMax/CDPL.pdf)
+
+### Items to check that may be casuing error on Allegro2
+
+`line 350`
+    `/* Setting ejection / tear off */`
+    `printf("%c%ct1", STX, ESC);`
+
+
