@@ -12,3 +12,5 @@ There must be something realted to the 3 bells causing the printer to stay in a 
 
 ![image](https://user-images.githubusercontent.com/31690/170798267-e6853116-b4a0-427b-9860-5b089c056353.png)
 
+From DPL user programming manual 
+[http://www.scaleservice.net/manuals/DataMax/CDPL.pdf](http://www.scaleservice.net/manuals/DataMax/CDPL.pdf)
