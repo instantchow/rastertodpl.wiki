@@ -22,3 +22,11 @@ From DPL user programming manual
     `printf("%c%ct1", STX, ESC);`
 
 
+## Helpful Hex
+
+`01 23`
+Total Reset of printer, needs to be sent multiple times sometimes (most of the time)
+
+`02 71`
+"reprint last format" reprint the last label
+
